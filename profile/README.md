@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Finvora-Platform/.github/main/profile/logo.png" alt="Finvora" width="120" />
+<img src="logo.png" alt="Finvora" width="120" />
 
 # Finvora
 
